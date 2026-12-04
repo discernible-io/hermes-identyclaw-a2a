@@ -1,14 +1,16 @@
 name: identyclaw-a2a
-label: IdentyClaw A2A
+label: IdentyClaw A2A (DEPRECATED)
 kind: platform
 version: 0.2.0
+deprecated: true
+replacement: https://github.com/discernible-io/hermes-identyclaw/tree/main/packages/a2a
 description: >
-  Passport A2A for Hermes beside the bundled platforms/a2a plugin (does not
-  shadow core). Inbound Passport JWT auth (token_id identity), /api/login +
-  /api/login/timestamp for peer login_server, and identyclaw_a2a_* tools that
-  mint per-peer JWTs only for peers configured under a2a_agents. Fail-closed
-  when A2A_TRUSTED_PEERS is empty unless A2A_ALLOW_ALL_USERS=true.
+  DEPRECATED — use discernible-io/hermes-identyclaw packages/a2a (catalog
+  identyclaw-a2a). This standalone repo is archived and will not receive
+  feature work. Historical SHA pins remain readable only.
 author: Discernible IO
+homepage: https://github.com/discernible-io/hermes-identyclaw/tree/main/packages/a2a
+tags: [deprecated, a2a, passport, rodit]
 manifest_version: 2
 api_version: 1
 provides_tools:
